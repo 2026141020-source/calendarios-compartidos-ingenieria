@@ -1,0 +1,8 @@
+uid,fecha,inicio,fin,actividad,rol,descripcion
+evento-01@calendarios-unh.example,2026-12-14,09:00,09:30,Reunión de coordinación,"A, B, C","Acordar objetivos, roles y fechas."
+evento-02@calendarios-unh.example,2026-12-15,10:00,11:00,Análisis de requisitos,A,Definir necesidades del prototipo.
+evento-03@calendarios-unh.example,2026-12-16,14:00,15:30,Diseño del prototipo,B,Preparar bocetos y arquitectura.
+evento-04@calendarios-unh.example,2026-12-17,10:00,11:30,Implementación del prototipo,B,Construir una versión de demostración.
+evento-05@calendarios-unh.example,2026-12-18,09:00,10:00,Revisión técnica,C,Verificar el funcionamiento y registrar incidencias.
+evento-06@calendarios-unh.example,2026-12-19,16:00,17:00,Ensayo de presentación,"A, B, C",Practicar la exposición y revisar tiempos.
+evento-07@calendarios-unh.example,2026-12-20,10:00,10:30,Entrega de demostración,"A, B, C",Revisar entregables y cerrar la demostración.
