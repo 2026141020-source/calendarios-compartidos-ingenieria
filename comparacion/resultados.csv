@@ -1,10 +1,10 @@
 plataforma,prueba,estado,fecha,tipo_cuenta,dispositivo,segundos,observacion,evidencia
-Google Calendar,P01,PENDIENTE,,,,,,
-Google Calendar,P02,PENDIENTE,,,,,,
-Google Calendar,P03,PENDIENTE,,,,,,
-Google Calendar,P04,PENDIENTE,,,,,,
-Google Calendar,P05,PENDIENTE,,,,,,
-Google Calendar,P06,PENDIENTE,,,,,,
+Google Calendar,P01,PENDIENTE,2026-12-13,Institucional,Computadora,,Importacion 7/7 confirmada; falta verificar horarios individuales.,evidencias/google-calendar/06-pantalla-importacion.png
+Google Calendar,P02,PENDIENTE,2026-12-13,Institucional,Computadora,,Dos colaboradores agregados; acceso de Jhon verificado.,evidencias/google-calendar/01-permisos-calendario.png
+Google Calendar,P03,APROBADA,2026-12-13,Institucional,Computadora,,Edicion colaborativa y sincronizacion confirmadas en prueba adaptada; tiempo no medido.,evidencias/google-calendar/05-edicion-otra-cuenta.png
+Google Calendar,P04,PENDIENTE,,,,,Falta comprobar permiso de solo lectura.,
+Google Calendar,P05,PENDIENTE,2026-12-13,Institucional,Computadora,,Recordatorio configurado; recepcion no comprobada.,evidencias/google-calendar/02-reunion-meet-recordatorio.png
+Google Calendar,P06,PENDIENTE,,,,,Falta comprobar actualizacion desde archivo externo.,
 Outlook Calendar,P01,PENDIENTE,,,,,,
 Outlook Calendar,P02,PENDIENTE,,,,,,
 Outlook Calendar,P03,PENDIENTE,,,,,,
