@@ -1,0 +1,10 @@
+﻿id,criterio,resultado_esperado,estado,observacion_real,evidencia,tiempo_segundos
+O01,Creacion del calendario,Calendario disponible,Pendiente,,,
+O02,Importacion ICS,7 eventos con datos coherentes,Pendiente,,,
+O03,Acceso compartido,Dos companeros con acceso,Pendiente,,,
+O04,Permisos,Edicion autorizada; lectura si se prueba,Pendiente,,,
+O05,Edicion colaborativa,Cambio guardado por otro integrante,Pendiente,,,
+O06,Sincronizacion,Cambio visible en otra cuenta,Pendiente,,,
+O07,Creacion colaborativa,Evento nuevo visible en otra cuenta,Pendiente,,,
+O08,Recordatorios,Configuracion y recepcion registradas por separado,Pendiente,,,
+O09,Reunion en linea,Disponibilidad y configuracion comprobadas,Pendiente,,,
