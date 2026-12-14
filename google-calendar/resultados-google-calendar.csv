@@ -1,0 +1,7 @@
+plataforma,prueba,estado,fecha,tipo_cuenta,dispositivo,segundos,observacion,evidencia
+Google Calendar,P01,PENDIENTE,2026-12-13,Institucional,Computadora / navegador,,Importacion 7/7 confirmada por A; falta contrastar horarios individuales.,evidencias/google-calendar/06-pantalla-importacion.png
+Google Calendar,P02,PENDIENTE,2026-12-13,Institucional,Computadora / navegador,,Permisos de B y C configurados; B accede. Falta confirmar consulta individual de C.,evidencias/google-calendar/01-permisos-calendario.png
+Google Calendar,P03,APROBADA,2026-12-13,Institucional,Computadora / navegador,,Cambio de 17:00 a 17:30 en reunion del 14; A confirma propagacion. Tiempo no medido; protocolo adaptado.,evidencias/google-calendar/04-evento-antes.png; evidencias/google-calendar/05-edicion-otra-cuenta.png
+Google Calendar,P04,PENDIENTE,,,,,No se ha probado una edicion con permiso de solo lectura.,
+Google Calendar,P05,PENDIENTE,2026-12-13,Institucional,Computadora / navegador,,Aviso de 10 minutos configurado; recepcion no observada.,evidencias/google-calendar/02-reunion-meet-recordatorio.png
+Google Calendar,P06,PENDIENTE,,,,,No se ha modificado la fuente externa tras importar.,
